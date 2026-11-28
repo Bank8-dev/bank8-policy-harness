@@ -1,0 +1,5 @@
+# Build artifacts
+/target
+
+# sqlx offline cache is COMMITTED (.sqlx/) — consumer builds run offline.
+# Cargo.lock is COMMITTED — reproducible pins (this crate is test-only, no binary).
