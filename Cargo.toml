@@ -18,5 +18,5 @@ path = "src/lib.rs"
 [dependencies]
 # The platform SDK pin - the harness asserts the platform's policy contract, so
 # it must use the same engine version the services do.
-sentin8 = { git = "https://github.com/Sentin8/sentin8-sdk", tag = "sdk-v1.0.0" }
+sentin8 = { git = "https://github.com/Sentin8/sentin8-sdk", tag = "sdk-v1.1.5" }
 uuid = { version = "1", features = ["v4"] }
