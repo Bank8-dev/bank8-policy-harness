@@ -3,7 +3,7 @@
 // SPDX-FileCopyrightText: Copyright Contributors to the Bank8 Group
 // SPDX-License-Identifier: Apache-2.0
 
-//! Shared Sentin8:Policy test harness (TST-11).
+//! Shared Sentin8:Policy test harness.
 //!
 //! Every service carried its own copy of the same ten policy tests - the same
 //! engine construction, the same `RequestCtx` builder, the same assertions -
